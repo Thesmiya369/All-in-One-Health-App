@@ -1,0 +1,43 @@
+{
+  "policies": [
+    {
+      "id": "policy_001",
+      "companyName": "Star Health",
+      "policyNumber": "SH-2026-7781",
+      "policyHolderName": "Arjun Mehta",
+      "coverageAmount": 500000,
+      "premiumAmount": 18500,
+      "startDate": "2025-08-01",
+      "expiryDate": "2026-08-01",
+      "premiumDueDate": "2026-07-22",
+      "familyMembers": [
+        { "id": "member_001", "name": "Arjun Mehta", "relationship": "Self" },
+        { "id": "member_002", "name": "Nisha Mehta", "relationship": "Spouse" },
+        { "id": "member_003", "name": "Kabir Mehta", "relationship": "Child" }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim_001",
+      "policyId": "policy_001",
+      "memberId": "member_002",
+      "memberName": "Nisha Mehta",
+      "hospitalName": "Apollo Hospital",
+      "claimAmount": 120000,
+      "claimDate": "2026-03-10",
+      "status": "approved",
+      "notes": "Appendectomy hospitalization claim"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc_001",
+      "policyId": "policy_001",
+      "kind": "policyDocument",
+      "fileName": "star_health_policy.pdf",
+      "mimeType": "application/pdf",
+      "storagePath": "storage/policies/star_health_policy.pdf"
+    }
+  ]
+}

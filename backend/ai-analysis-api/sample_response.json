@@ -1,0 +1,46 @@
+{
+  "health_score": 74,
+  "summary": "Your current health signals suggest a few improvement areas, especially activity and sleep consistency.",
+  "current_health_status": [
+    "Your BMI is in the overweight range.",
+    "Your sleep is below recommended levels.",
+    "Your daily activity level is currently on the lower side."
+  ],
+  "risk_prediction": [
+    {
+      "name": "Diabetes",
+      "level": "Medium",
+      "reason": "Family history and current lifestyle suggest a higher general risk."
+    },
+    {
+      "name": "Heart disease",
+      "level": "Low",
+      "reason": "Current profile suggests a lower general cardiovascular risk right now."
+    }
+  ],
+  "lifestyle_suggestions": [
+    "Add short walking sessions to improve daily movement.",
+    "Try a more consistent bedtime and reduce late-night screen time.",
+    "Spread water intake across the day and keep a bottle nearby."
+  ],
+  "doctor_suggestions": [
+    "General physician",
+    "Dietician"
+  ],
+  "trend_insights": [
+    "Your hydration trend is improving compared with earlier this week.",
+    "Your sleep duration has declined recently."
+  ],
+  "weekly_plan": {
+    "diet": [
+      "Build meals around fiber, hydration, and regular meal timing."
+    ],
+    "exercise": [
+      "Schedule 4 short walks or low-impact sessions this week."
+    ],
+    "sleep": [
+      "Keep a consistent bedtime for at least 5 nights this week."
+    ]
+  },
+  "disclaimer": "This is not medical advice. Please consult a healthcare professional."
+}

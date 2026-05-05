@@ -1,0 +1,65 @@
+{
+  "habits": [
+    {
+      "id": "habit_water_1",
+      "name": "Drink 8 glasses of water",
+      "reminderHour": 9,
+      "reminderMinute": 0,
+      "completedDates": ["2026-03-23", "2026-03-24", "2026-03-25"]
+    },
+    {
+      "id": "habit_walk_1",
+      "name": "Evening walk",
+      "reminderHour": 18,
+      "reminderMinute": 30,
+      "completedDates": ["2026-03-24"]
+    }
+  ],
+  "dietPlan": [
+    {
+      "mealType": "Breakfast",
+      "title": "Oats and boiled eggs",
+      "description": "High-fiber start with hydration and moderate protein.",
+      "calories": 420
+    },
+    {
+      "mealType": "Lunch",
+      "title": "Grilled vegetables with dal",
+      "description": "Balanced carbs, protein, and vegetables for steady energy.",
+      "calories": 620
+    }
+  ],
+  "foodLogs": [
+    {
+      "id": "food_1",
+      "name": "Apple and peanuts",
+      "mealType": "Snack",
+      "calories": 180,
+      "loggedAt": "2026-03-25T11:30:00.000Z"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise_1",
+      "title": "Brisk Walk",
+      "description": "Steady walk for cardio and consistency.",
+      "focusArea": "Cardio",
+      "durationMinutes": 25,
+      "beginnerFriendly": true,
+      "completedDates": ["2026-03-25"]
+    },
+    {
+      "id": "exercise_2",
+      "title": "Home Mobility Flow",
+      "description": "Joint-friendly stretches and mobility routine.",
+      "focusArea": "Mobility",
+      "durationMinutes": 12,
+      "beginnerFriendly": true,
+      "completedDates": []
+    }
+  ],
+  "assistantPromptExample": {
+    "question": "How should I improve my routine this week?",
+    "response": "Focus on one evening walk habit, keep meals balanced, and complete at least two short home workouts."
+  }
+}
